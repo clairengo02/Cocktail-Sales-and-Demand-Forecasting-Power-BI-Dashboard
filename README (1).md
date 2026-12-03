@@ -23,7 +23,7 @@ This project was developed to explore commercial performance and demand patterns
 [Download the Power BI dashboard (.pbix)](https://raw.githubusercontent.com/clairengo02/Cocktail-Sales-and-Demand-Forecasting-Power-BI-Dashboard/main/Cocktail%20Sales%20and%20Demand%20Forecasting%20Power%20BI%20Dashboard.pbix)
 
 
-> Microsoft Power BI Desktop is required to open the PBIX file. The animated landing page uses the HTML Content custom visual.
+> Microsoft Power BI Desktop is required to open the PBIX file.
 
 ---
 
